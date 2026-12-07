@@ -19,3 +19,7 @@ Build and test the updated tool locally, replace all production files in this re
 ## Rights
 
 © 2026 Grampians Local Health Service Network. All rights reserved. See `TERMS.md` and `LICENSE.md`.
+
+
+## V7.1.1 fix
+Care-phase condition details now render below the complete card grid to prevent overlap.
